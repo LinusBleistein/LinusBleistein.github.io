@@ -1,0 +1,53 @@
+# One "section" per heading. "what" accepts Markdown (**bold**, [link](https://...)).
+- section: Experience
+  entries:
+    - when: "Fall 2026 – now"
+      what: "**Schneider Electric**, lead research scientist."
+    - when: "2025 – 2026"
+      what: "**EPFL**, postdoctoral researcher, jointly in the teams of Charlotte Bunne and Bart Deplancke. Supported by a postdoctoral fellowship from the EPFL AI Center."
+    - when: "2025"
+      what: "**Inria Montpellier** (PreMeDICaL team) and **Université Dauphine – PSL**, postdoctoral researcher, hosted by Julie Josse and Aurélien Bellet."
+    - when: "Spring – Fall 2024"
+      what: "**Owkin**, Paris, PhD intern in the biostatistics and causality team."
+    - when: "Spring 2023"
+      what: "**MBZUAI**, UAE, visiting student in the machine learning department."
+- section: Education
+  entries:
+    - when: "2021 – 2025"
+      what: "**PhD, Inria Paris** (HeKA team), supervised by Agathe Guilloux and Anne-Sophie Jannot. Visiting student at Inria Montpellier (PreMeDICaL) in Fall 2024."
+    - when: "2025"
+      what: "**Institut Gustave Roussy**, complementary diploma (*diplôme universitaire*) in Therapeutical Innovations in Oncology."
+    - when: "2016 – 2021"
+      what: "**École Normale Supérieure**, Paris. Graduated in mathematics, computer science and economics."
+    - when: "2020"
+      what: "**Sorbonne University**, Master 2 in Mathematics (Optimization, Control and Calculus of Variations). Thesis supervised by [Gérard Biau](https://perso.lpsm.paris/~biau/), [Claire Boyer](https://perso.lpsm.paris/~cboyer/) and [Adeline Fermanian](https://afermanian.github.io/)."
+    - when: "2019"
+      what: "**Paris School of Economics**, Master 1 in Economics (Analysis and Policy in Economics). Advised by the late [Daniel Cohen](https://fr.wikipedia.org/wiki/Daniel_Cohen_(%C3%A9conomiste))."
+- section: Service and organization
+  entries:
+    - when: "2026"
+      what: "**NeurIPS Europe**, general chair, Paris."
+    - when: "2026"
+      what: "**Recent Advances in Machine Learning for Healthcare**, one-day workshop, Paris, with Judith Abecassis, Julie Alberge, Clément Berenfeld, Agathe Guilloux and Julie Josse."
+    - when: "2025"
+      what: "**EurIPS**, sponsorship co-chair, Copenhagen."
+    - when: "2025"
+      what: "**[Neural Dynamical Systems for Time-Series Data](https://ndstd25.univie.ac.at/)**, workshop, Vienna, with Christa Cuchiero, Nina Drobac, Adeline Fermanian, Paul Hager and Olivier Wintenberger."
+    - when: "2024"
+      what: "**MECOSA**, one-day workshop on Methodological and Computational Advances in Survival Analysis, Paris, with Judith Abecassis, Julie Alberge, Agathe Guilloux and Julie Josse."
+    - when: "2022 – 2024"
+      what: "**[NeurIPS in Paris](https://neuripsinparis.github.io/neurips2023paris/)**, organizer in 2023 and 2024 with Edwige Cyffers, Adeline Fermanian and Nathan Doumèche, and involved in 2022. Over 60 oral presentations, two poster sessions and a mentoring session for 250 attendees, supported by Apple, Criteo, Google, G-Research, Owkin and SCAI."
+    - when: "During PhD"
+      what: "**Junior Seminar ML and Healthcare**, co-founder of a monthly seminar for young researchers, with [Pierre Clavier](https://pierreclavier.github.io/aboutme/) and Agathe Senellart."
+    - when: "2021 – 2022"
+      what: "**Normaliens à l’Hôtel-Dieu**, co-organizer with Martin Dumont of an internship program for ENS students in a Parisian hospital."
+    - when: "Reviewing"
+      what: "AISTATS (2023–2025), ICML (2023, 2025, 2026), ICLR (2024–2025), NeurIPS (2025, 2026)."
+- section: Teaching and supervision
+  entries:
+    - when: "2025 – 2026"
+      what: "**Generative AI and Foundation Models**, EPFL. 2 hours and exam design."
+    - when: "2021"
+      what: "**Python 101** (9 hours) and **Survival Analysis with Longitudinal Data** (6 hours), M2 Massive Data in Healthcare."
+    - when: "Spring 2023"
+      what: "Internship supervision, with Agathe Guilloux: **Killian Bakong-Épouné** (Inria) and **[Asma Ahmed Hashmi](https://www.linkedin.com/in/asma-ahmed-hashmi-67901055/)** (MBZUAI)."

@@ -1,0 +1,5 @@
+{% assign shown = site.posts %}{% if include.limit %}{% assign shown = site.posts | slice: 0, include.limit %}{% endif %}
+{% if shown.size == 0 %}<p>No posts yet.</p>{% endif %}
+<ul class="posts">
+{% for post in shown %}<li><time class="meta" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %Y" }}</time><div><a href="{{ post.url | relative_url }}">{{ post.title }}</a>{% if post.description %}<p>{{ post.description }}</p>{% endif %}</div></li>
+{% endfor %}</ul>

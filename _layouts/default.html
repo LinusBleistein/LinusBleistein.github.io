@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600&family=Instrument+Sans:ital,wght@0,400;0,600;1,400&display=swap">
+  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+  {% seo %}
+  {% feed_meta %}
+  {% if page.math %}<script>MathJax = {tex: {inlineMath: [['\\(', '\\)'], ['$', '$']]}};</script>
+  <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>{% endif %}
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="site-name" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+    <nav aria-label="Main">
+      {% for item in site.data.menu %}{% assign current = false %}{% if item.url == page.url %}{% assign current = true %}{% elsif item.url != "/" and page.url contains item.url %}{% assign current = true %}{% endif %}
+      <a href="{{ item.url | relative_url }}"{% if current %} aria-current="page"{% endif %}>{{ item.title }}</a>{% endfor %}
+    </nav>
+  </header>
+  <div class="rule"></div>
+  <main id="main">
+    {{ content }}
+  </main>
+  <footer class="site-footer">
+    <span>© {{ site.time | date: "%Y" }} {{ site.title }}</span>
+    <a href="{{ '/travel/' | relative_url }}">Travel policy</a>
+    <a href="{{ '/feed.xml' | relative_url }}">Blog RSS</a>
+  </footer>
+</body>
+</html>

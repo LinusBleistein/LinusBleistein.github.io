@@ -1,0 +1,125 @@
+# One block per paper, shown in this order. Copy a block to add a paper.
+#   type:    publication  or  preprint   (decides the section on the Research page)
+#   title, authors, venue, year: required. "L. Bleistein" is made bold for you.
+#   url, award, note, summary:   optional, delete the line if you don't need it.
+# Keep the quotes around text, and indent the summary under "summary: >".
+
+# ---------------------------------------------------------------- Publications
+- type: publication
+  title: "Measure Less, Know More: Self-Supervised Test-Time Feature Acquisition"
+  authors: "E. Jain, L. Bleistein, B. Deplancke, C. Bunne"
+  venue: NeurIPS
+  year: 2026
+  url: https://arxiv.org/abs/2610.03454
+  summary: >
+    Models that combine many kinds of measurements are powerful, but collecting every measurement for each new case is expensive and often redundant. We ask which one to acquire next when the downstream task is not known in advance. Our method, ECHO-k, uses the internal representations of a pretrained model as a stand-in for the unknown target, and learns a reinforcement learning policy that picks measurements one after the other. We support the idea with theory in a simplified linear setting, and show that it improves performance under a fixed measurement budget across several foundation models.
+
+- type: publication
+  title: "Causal Evaluation of Membership Inference Attacks"
+  authors: "M. Even*, C. Berenfeld*, L. Bleistein, T. Cebere, J. Josse, A. Bellet"
+  venue: NeurIPS
+  year: 2026
+  url: https://arxiv.org/abs/2602.02819
+  note: "Poster presentation at CAp 2026."
+  summary: >
+    Membership inference attacks try to guess whether a data point was used to train a model, and serve as a standard test of privacy leakage. Evaluating them properly means retraining the model many times, so cheaper shortcuts with one or zero retraining are common, without clear guarantees. We recast the problem as causal inference: memorization is the causal effect of including a point in the training set. This reveals why the shortcuts are biased (training points interfere with each other, and members and non-members may follow different distributions) and leads to corrected estimators with guarantees, which we test on models including LLMs.
+
+- type: publication
+  title: "Variational Inference for Uncertain Optimal Transport via Sinkhorn Parametrization"
+  authors: "A. De, L. Bleistein, A.F. Thielmann, B. Säfken"
+  venue: ICML
+  year: 2026
+  url: https://openreview.net/pdf?id=93zkGLrp6P
+
+- type: publication
+  title: "Optimal Transport under Group Fairness Constraints"
+  authors: "L. Bleistein*, M. Dagréou*, F. Andrade*, T. Boudou, A. Bellet"
+  venue: ICML
+  year: 2026
+  url: https://arxiv.org/abs/2601.07144
+  award: "Spotlight, top 2.2%"
+  note: "Oral presentation at CAp 2026."
+  summary: >
+    Matching algorithms allocate scarce resources and positions, so it matters who gets matched with whom. Working with optimal transport, we define a notion of group fairness in which the probability of matching people from any two groups must meet a chosen target. We adapt the Sinkhorn algorithm to compute perfectly fair plans. Because exact fairness can cost a lot in matching quality, we also propose two relaxations, one that penalizes unfairness and one that learns a cost inducing fair matchings, both with theoretical guarantees, and we study the resulting trade-off empirically.
+
+- type: publication
+  title: "Dynamical Survival Analysis with Controlled Latent States"
+  authors: "L. Bleistein*, V.T. Nguyen*, A. Fermanian, A. Guilloux"
+  venue: ICML
+  year: 2024
+  url: https://arxiv.org/abs/2401.17077
+  summary: >
+    We want to predict when events happen to an individual, using both fixed characteristics and time series observed at irregular times. We model the individual's event intensity as the solution of a controlled differential equation driven by the data. This gives two estimators: a neural one, and CoxSig, a simpler one that becomes linear once the time series are summarized by their signatures. Both come with learning guarantees, and we evaluate them on simulated data and on applications in finance, predictive maintenance and food supply chains.
+
+- type: publication
+  title: "On the Generalization and Approximation Capacities of Neural Controlled Differential Equations"
+  authors: "L. Bleistein, A. Guilloux"
+  venue: ICLR
+  year: 2024
+  url: https://arxiv.org/abs/2305.16791
+  note: "Presented at the ICML Workshop on New Frontiers in Learning, Control, and Dynamics, 2023."
+  summary: >
+    Neural controlled differential equations are a leading method for learning from irregularly sampled time series, but their performance had not been analyzed theoretically. We prove a generalization bound that depends on how regular the time series are. We then quantify two sources of error, one due to observing the series at only a few times and one due to the limits of the neural network itself, and show how classical approximation results for neural networks carry over to this setting.
+
+- type: publication
+  title: "Learning the Dynamics of Sparsely Observed Interacting Systems"
+  authors: "L. Bleistein*, A. Fermanian*, A.S. Jannot, A. Guilloux"
+  venue: ICML
+  year: 2023
+  url: https://arxiv.org/abs/2301.11647
+  summary: >
+    How can we learn the way one time series drives another when the first is measured irregularly and the second is seen only a few times? We treat the link between the two as a controlled differential equation. Using the theory of signatures, this nonlinear problem becomes a high-dimensional linear regression, which is cheap to solve. We prove a bound on the prediction error that makes the role of each individual's sampling explicit, and illustrate the method on simulations and epidemiological data.
+
+- type: publication
+  title: "Parcours hospitaliers des patients atteints de la COVID-19 de mars 2020 à janvier 2021"
+  authors: "H. El-Rais, M. Aflak-Kattar, L. Bleistein"
+  venue: "Les Dossiers de la DREES"
+  year: 2021
+  url: https://drees.solidarites-sante.gouv.fr/publications/les-dossiers-de-la-drees/parcours-hospitaliers-des-patients-atteints-de-la-covid-19-de
+
+# ------------------------------------------------------------------- Preprints
+- type: preprint
+  title: "SurvICL: a Foundation Model for In-Context Survival Analysis"
+  authors: "J. Alberge, L. Bleistein, J. Abecassis, M. Le Morvan, G. Varoquaux, D. Holzmüller"
+  venue: Preprint
+  year: 2026
+  url: https://arxiv.org/abs/2610.22242
+  summary: >
+    Foundation models for tables now beat classical methods in classification and regression, yet for survival analysis, where outcomes are often censored and cohorts small, we find that none outperforms the decades-old Cox model. SurvICL fills this gap: trained only on synthetic data, it predicts survival curves for a new dataset in context, without tuning. Because synthetic event times are known exactly, training needs only a plain quantile regression loss. On 63 held-out datasets from a new benchmark of 103, it outperforms 20 baselines and is the first model to rank above Cox on small datasets.
+
+- type: preprint
+  title: "Privacy Auditing with Zero (0) Training Run"
+  authors: "T. Cebere, M. Even, L. Bleistein, A. Bellet"
+  venue: Preprint
+  year: 2026
+  url: https://arxiv.org/abs/2605.14591
+  award: "Spotlight, EuroTDP 2026"
+  summary: >
+    Privacy audits measure how much a trained model leaks about its data, but usually require retraining it or controlling what goes into training, which is out of reach for large deployed models. We propose Zero-Run auditing, which needs only examples known to be in the training set and examples known not to be. The difficulty is that the two groups may differ for reasons unrelated to privacy. Borrowing from causal inference, we propose two corrections that keep the audit valid, and demonstrate them on synthetic data and on image and text models.
+
+- type: preprint
+  title: "Optimal Transport with Heterogeneously Missing Data"
+  authors: "L. Bleistein, A. Bellet, J. Josse"
+  venue: Preprint
+  year: 2025
+  url: https://arxiv.org/abs/2505.17291
+  summary: >
+    Optimal transport compares datasets, but standard tools assume that nothing is missing. We study the case where entries are missing completely at random, with rates that may differ across features and datasets. We show how to correct the resulting bias in the Wasserstein distance between Gaussian distributions and in linear Monge maps with little effect on sample complexity. We also show that entropic optimal transport can be estimated consistently with a matrix completion method, and give a way to tune it without a validation set.
+
+- type: preprint
+  title: "Predicting Gene Essentiality and Drug Response from Perturbation Screens in Preclinical Cancer Models"
+  authors: "B. Bodinier, G. Dissez, L. Bleistein, A. Dauvin"
+  venue: Preprint
+  year: 2025
+  url: https://arxiv.org/abs/2502.15646
+  summary: >
+    Large laboratory screens test how cancer models react when genes are switched off or drugs are applied. Predicting these reactions in untested models could help prioritize experiments. We introduce LEAP, an ensemble strategy that combines predictors trained on diverse representations of gene expression. It consistently improves predictions for unseen cell lines, and reaches near state-of-the-art performance at low computational cost when paired with simple LASSO models. We also propose a way to identify the biological pathways behind the predictions.
+
+- type: preprint
+  title: "Large Language Models as Markov Chains"
+  authors: "O. Zekri, A. Odonnat, A. Benechehab, L. Bleistein, N. Boullé, I. Redko"
+  venue: Preprint
+  year: 2024
+  url: https://arxiv.org/abs/2410.02724
+  summary: >
+    Language models work remarkably well, but why they generalize is poorly understood. We show that autoregressive transformer-based language models are equivalent to Markov chains on a finite state space, which lets us study how they generate text from first principles. The analysis sheds light on familiar failures such as repetition and incoherent answers at high temperature, and yields generalization bounds for both pretraining and in-context learning. Experiments with Llama and Gemma models agree with the theory.

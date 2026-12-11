@@ -1,4 +1,25 @@
-title: Linus Bleistein 
-description: 
-logo: assets/img/githubavatar.jpeg
-theme: jekyll-theme-minimal
+title: Linus Bleistein
+tagline: Lead research scientist
+description: Lead research scientist at Schneider Electric, working on foundation models, AI safety and the theory of benchmarking.
+url: "https://linusbleistein.github.io"
+baseurl: ""
+lang: en
+
+# Links shown on the home page and in the footer
+email: linus.bleistein@gmail.com
+email_cc: linus.bleistein@se.com
+github: LinusBleistein
+linkedin: linus-bleistein-431388114
+x: bleistein_linus
+
+# How many news items to show before "Older news"
+news_limit: 5
+
+permalink: /blog/:year/:title/
+plugins: [jekyll-feed, jekyll-seo-tag, jekyll-sitemap]
+exclude: [README.md]
+
+# Blog posts get their design automatically
+defaults:
+  - scope: {path: "", type: posts}
+    values: {layout: post}

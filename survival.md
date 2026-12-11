@@ -1,3 +1,0 @@
-# Survival analysis 
-
-# Suggested reading 

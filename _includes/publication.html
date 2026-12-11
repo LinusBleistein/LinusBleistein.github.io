@@ -1,0 +1,6 @@
+<li class="pub">
+  <h3>{% if include.pub.url %}<a href="{{ include.pub.url }}">{{ include.pub.title }}</a>{% else %}{{ include.pub.title }}{% endif %}</h3>
+  <p class="authors">{{ include.pub.authors | replace: "L. Bleistein", "<strong>L. Bleistein</strong>" }}</p>
+  <p class="venue">{{ include.pub.venue }} {{ include.pub.year }}{% if include.pub.award %} <span class="tag">{{ include.pub.award }}</span>{% endif %}{% if include.pub.note %} <span class="note">· {{ include.pub.note }}</span>{% endif %}</p>
+  {% if include.pub.summary %}<details><summary>Summary</summary><div>{{ include.pub.summary | markdownify }}</div></details>{% endif %}
+</li>

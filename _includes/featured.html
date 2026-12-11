@@ -1,0 +1,13 @@
+{% comment %}
+  "Selected papers" on the home page. `featured` must be a list of papers taken
+  from site.data.publications. While it is empty the section stays hidden.
+
+  TODO(human): fill `featured` with the papers you want visitors to see first.
+{% endcomment %}
+{% assign featured = "" | split: "" %}
+
+{% if featured.size > 0 %}
+<h2>Selected papers</h2>
+<ul class="pubs">{% for pub in featured %}{% include publication.html pub=pub %}{% endfor %}</ul>
+<p><a href="{{ '/research/' | relative_url }}">All papers</a></p>
+{% endif %}
